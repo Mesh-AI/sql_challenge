@@ -1,3 +1,4 @@
-The THIEF is:
-The city the thief ESCAPED TO:
-The ACCOMPLICE is:
+The THIEF is Bruce passport number 5773159633.
+He was driving the car with plate 94KL13X.
+The city the thief ESCAPED TO: Was New York.
+The ACCOMPLICE is: Robin.
