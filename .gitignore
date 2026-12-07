@@ -6,3 +6,5 @@ ENV/
 
 # Environment variable files
 .env
+
+.vscode/
